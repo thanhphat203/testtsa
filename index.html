@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THÀNH PHÁT TECH - PC Gaming, Laptop & Sửa Chữa Tận Nơi</title>
+    <meta name="description" content="THANHPHAT Tech Store - Trùm cung cấp linh kiện PC, Laptop Gaming, Build PC đồ họa và dịch vụ sửa chữa máy tính tận nhà.">
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-inner">
+            <a href="#" class="logo click-sound">
+                <i class="fa-solid fa-bolt"></i> THANHPHAT
+            </a>
+            <div class="search-bar">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="live-search" placeholder="Gõ tên món đồ bro cần tìm (VD: RTX, Akko)...">
+            </div>
+            <nav class="nav-links">
+                <a href="#danh-muc" class="click-sound">Cửa Hàng</a>
+                <a href="#build-ho" class="click-sound">Lắp ráp PC</a>
+                <a href="#sua-chua" class="highlight-link click-sound"><i class="fa-solid fa-truck-medical"></i> Sửa Máy Tận Nơi</a>
+            </nav>
+            <div class="action-buttons">
+                <div id="cart-icon-target" class="cart-btn click-sound" onclick="toggleCart()">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span id="cart-count" class="badge">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero" id="hero-section">
+            <div id="particles-js"></div>
+            <div class="hero-content" data-aos="fade-right">
+                <div class="tag"><i class="fa-solid fa-crown"></i> Hệ Thống Linh Kiện & Dịch Vụ IT Số 1</div>
+                <h1>Cấu Hình Siêu Cấp<br><span class="highlight-rgb">Giá Rẻ Tận Gốc</span></h1>
+                <p>Từ linh kiện ráp máy, Setup góc làm việc đến Dịch vụ gọi thợ sửa máy tính tại nhà. THÀNH PHÁT lo hết cho bro!</p>
+                <div class="hero-btns">
+                    <a href="#danh-muc" class="btn-primary click-sound">Khám Phá Đồ Nghề</a>
+                    <a href="#sua-chua" class="btn-secondary click-sound">Gọi Thợ Sửa Máy</a>
+                </div>
+            </div>
+            <div class="hero-visual" data-aos="fade-left">
+                <img src="https://images.unsplash.com/photo-1587202372634-32705e3bf49c?q=80&w=800&auto=format&fit=crop" alt="PC Setup">
+            </div>
+        </section>
+
+        <section id="search-results-section" class="category-section mt-5" style="display: none;">
+            <div class="section-header text-center"><h2>🔍 KẾT QUẢ TÌM KIẾM</h2></div>
+            <div class="grid-5" id="grid-search"></div>
+        </section>
+
+        <div id="main-content-wrapper">
+            <section id="danh-muc" class="mega-categories mt-5" data-aos="fade-up">
+                <div class="section-header text-center">
+                    <h2 class="title-gradient">DANH MỤC SẢN PHẨM</h2>
+                </div>
+                <div class="cat-icon-grid">
+                    <div class="cat-icon-item click-sound" onclick="document.getElementById('khu-man-hinh').scrollIntoView({behavior: 'smooth'})">
+                        <img src="https://i.postimg.cc/fy20Qrzv/icons8-screen-50.png" alt="Màn Hình"><span>Màn Hình</span>
+                    </div>
+                    <div class="cat-icon-item click-sound" onclick="document.getElementById('khu-ban-phim').scrollIntoView({behavior: 'smooth'})">
+                        <img src="https://i.postimg.cc/T3mhtwDq/icons8-keyboard-50.png" alt="Bàn Phím"><span>Bàn Phím</span>
+                    </div>
+                    <div class="cat-icon-item click-sound" onclick="document.getElementById('khu-case').scrollIntoView({behavior: 'smooth'})">
+                        <img src="https://i.postimg.cc/g2vkvTCR/icons8-my-computer-100.png" alt="Case PC"><span>Case PC</span>
+                    </div>
+                    <div class="cat-icon-item click-sound" onclick="document.getElementById('khu-ram').scrollIntoView({behavior: 'smooth'})">
+                        <img src="https://i.postimg.cc/0yq92Cz0/icons8-computer-ram-100.png" alt="RAM"><span>RAM PC</span>
+                    </div>
+                    <div class="cat-icon-item click-sound" onclick="document.getElementById('khu-khac').scrollIntoView({behavior: 'smooth'})">
+                        <img src="https://i.postimg.cc/8CzcNbY2/icons8-vga-card-96.png" alt="VGA"><span>VGA Card</span>
+                    </div>
+                    <div class="cat-icon-item click-sound" onclick="document.getElementById('khu-khac').scrollIntoView({behavior: 'smooth'})">
+                        <img src="https://i.postimg.cc/7h3wgCcq/icons8-cpu-50.png" alt="CPU"><span>CPU</span>
+                    </div>
+                    <div class="cat-icon-item click-sound" onclick="document.getElementById('khu-khac').scrollIntoView({behavior: 'smooth'})">
+                        <img src="https://i.postimg.cc/Hksdyktr/icons8-mainboard-32.png" alt="Mainboard"><span>Mainboard</span>
+                    </div>
+                    <div class="cat-icon-item click-sound" onclick="document.getElementById('khu-khac').scrollIntoView({behavior: 'smooth'})">
+                        <img src="https://i.postimg.cc/WbNQ9fqw/icons8-ssd-50.png" alt="SSD"><span>Ổ Cứng SSD</span>
+                    </div>
+                </div>
+            </section>
+
+            <div class="flash-sale-banner mt-5" data-aos="fade-up">
+                <div class="fs-title"><i class="fa-solid fa-bolt fa-fade"></i> FLASH SALE GIỜ VÀNG</div>
+                <div class="fs-timer">
+                    KẾT THÚC SAU: 
+                    <span id="h">02</span> : <span id="m">45</span> : <span id="s">30</span>
+                </div>
+            </div>
+
+            <section id="khu-man-hinh" class="category-section mt-5" data-aos="fade-up">
+                <div class="section-header red-header"><h2><i class="fa-solid fa-desktop"></i> MÀN HÌNH ĐỒ HỌA & GAMING</h2></div>
+                <div class="grid-5" id="grid-man-hinh">
+                    </div>
+            </section>
+
+            <section id="khu-ban-phim" class="category-section mt-5" data-aos="fade-up">
+                <div class="section-header red-header"><h2><i class="fa-solid fa-keyboard"></i> BÀN PHÍM CƠ CUSTOM & GAMING</h2></div>
+                <div class="grid-5" id="grid-ban-phim"></div>
+            </section>
+
+            <section id="khu-case" class="category-section mt-5" data-aos="fade-up">
+                <div class="section-header red-header"><h2><i class="fa-solid fa-box"></i> THÙNG MÁY (CASE) CỰC CHẤT</h2></div>
+                <div class="grid-5" id="grid-case"></div>
+            </section>
+
+            <section id="khu-ram" class="category-section mt-5" data-aos="fade-up">
+                <div class="section-header red-header"><h2><i class="fa-solid fa-memory"></i> RAM PC CAO CẤP</h2></div>
+                <div class="grid-5" id="grid-ram"></div>
+            </section>
+
+            <section id="khu-khac" class="category-section mt-5" data-aos="fade-up">
+                <div class="section-header red-header"><h2><i class="fa-solid fa-microchip"></i> TỔNG HỢP LINH KIỆN & THIẾT BỊ KHÁC</h2></div>
+                <div class="tab-menu" id="tab-khac">
+                    <button class="tab-btn active click-sound" onclick="changeCustomTab('all', this)">🔥 Tất Cả</button>
+                    <button class="tab-btn click-sound" onclick="changeCustomTab('vga', this)">VGA Card</button>
+                    <button class="tab-btn click-sound" onclick="changeCustomTab('cpu', this)">CPU Intel/AMD</button>
+                    <button class="tab-btn click-sound" onclick="changeCustomTab('mainboard', this)">Mainboard</button>
+                    <button class="tab-btn click-sound" onclick="changeCustomTab('ssd', this)">Ổ cứng SSD</button>
+                    <button class="tab-btn click-sound" onclick="changeCustomTab('chuot', this)">Chuột Gaming</button>
+                    <button class="tab-btn click-sound" onclick="changeCustomTab('laptop', this)">Laptop</button>
+                </div>
+                <div class="grid-5" id="grid-khac"></div>
+            </section>
+        </div>
+
+        <section id="build-ho" class="build-request-section mt-5" data-aos="zoom-in">
+            <div class="glass-panel">
+                <div class="build-info">
+                    <h2 style="color: #3b82f6;"><i class="fa-solid fa-wrench"></i> Bạn chưa biết làm bộ máy như thế nào ?</h2>
+                    <p>Chỉ cần nhập ngân sách và nhu cầu kỹ thuật viên THÀNH PHÁT sẽ tư vấn, ráp máy chuẩn chỉ, đi dây giấu kín và freeship tận giường.</p>
+                </div>
+                <div class="build-form glow-border">
+                    <input type="text" id="b-name" class="custom-input mb-3" placeholder="Tên của bro">
+                    <input type="text" id="b-phone" class="custom-input mb-3" placeholder="Số điện thoại (Zalo/Call)">
+                    <input type="number" id="b-budget" class="custom-input mb-3" placeholder="Ngân sách (VD: 15000000)">
+                    <select id="b-need" class="custom-input mb-3">
+                        <option>TRADING , ĐA MÀN HÌNH ,...</option>
+                        <option>EDIT CHỈNH SỬA VIDEO ,...</option>
+                        <option>CHIẾN GAME MAX SETTING ,...</option>
+                        <option>HỌC TẬP , VĂN PHÒNG</option>
+                    </select>
+                    <button class="btn-primary w-100 click-sound" onclick="submitBuild()">GỬI YÊU CẦU TƯ VẤN <i class="fa-solid fa-paper-plane"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <section id="sua-chua" class="build-request-section mt-5 mb-5" data-aos="zoom-in">
+            <div class="glass-panel repair-panel glow-border-red">
+                <div class="build-info">
+                    <h2 style="color: #ef4444; font-weight: 900; text-transform: uppercase;"><i class="fa-solid fa-truck-fast fa-shake"></i> Cứu Hộ PC / Laptop Tận Nhà</h2>
+                    <p style="color: #e5e5e5; font-size: 15px;">Máy mở không lên? Màn hình xanh? Kêu tít tít? Hay máy quá nóng cần vệ sinh?<br><br>
+                    <b style="color: white; font-size: 16px;">Không cần ôm máy ra đường! Thợ THÀNH PHÁT sẽ xách đồ nghề tới tận cửa phòng bro.</b> Bắt đúng bệnh, báo giá trước khi làm.</p>
+                </div>
+                <div class="build-form">
+                    <input type="text" id="r-name" class="custom-input mb-3" placeholder="Tên người cần cứu nét">
+                    <input type="text" id="r-phone" class="custom-input mb-3" placeholder="Số điện thoại liên hệ">
+                    <input type="text" id="r-address" class="custom-input mb-3" placeholder="Địa chỉ nhà (Số nhà, đường, quận...)">
+                    <textarea id="r-issue" class="custom-input mb-3" rows="3" placeholder="Mô tả bệnh của máy (VD: Đang xài tắt nguồn, quạt kêu to...)"></textarea>
+                    <button class="btn-repair w-100 click-sound" onclick="submitRepair()">GỌI THỢ TỚI NGAY <i class="fa-solid fa-motorcycle"></i></button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="bottom-left-contact click-sound" onclick="window.location.href='tel:19000243'">
+        <div class="icon-pulse"><i class="fa-solid fa-phone-volume"></i></div>
+        <div class="info">
+            <span style="font-size: 11px; font-weight: bold;">GỌI TƯ VẤN MUA HÀNG</span>
+            <strong style="font-size: 18px;">1900 0243</strong>
+        </div>
+    </div>
+    
+    <div class="floating-socials">
+        <a href="#" class="zalo click-sound"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Icon_of_Zalo.svg/1024px-Icon_of_Zalo.svg.png" alt="Zalo"></a>
+        <button class="scroll-top click-sound" onclick="window.scrollTo(0,0)"><i class="fa-solid fa-arrow-up"></i></button>
+    </div>
+
+    <div id="quickview-modal" class="modal-overlay">
+        <div class="quickview-box">
+            <button class="close-qv click-sound" onclick="closeQuickView()"><i class="fa-solid fa-xmark"></i></button>
+            <div class="qv-content">
+                <div class="qv-images">
+                    <div class="qv-main-img-box"><img id="qv-main-img" src="" alt="Ảnh"></div>
+                    <div class="qv-thumbnails" id="qv-thumbnails"></div>
+                </div>
+                <div class="qv-info">
+                    <h2 id="qv-title">Tên</h2>
+                    <p class="qv-price" id="qv-price">0đ</p>
+                    <div class="qv-desc" id="qv-desc">Mô tả</div>
+                    <button class="btn-primary w-100 mt-3 click-sound" id="qv-add-btn" style="box-shadow: 0 0 15px rgba(255,0,0,0.5);"><i class="fa-solid fa-cart-plus"></i> CHỐT ĐƠN VÀO GIỎ</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="cart-overlay" class="cart-overlay" onclick="toggleCart()"></div>
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h3><i class="fa-solid fa-bag-shopping"></i> Giỏ Hàng Của Bro</h3>
+            <button class="close-cart click-sound" onclick="toggleCart()"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="cart-body" id="cart-items"></div>
+        <div class="cart-footer">
+            <div class="cart-total"><span>Tổng Bill:</span><span id="cart-total-price" class="highlight-rgb">0đ</span></div>
+            <button class="btn-primary w-100 mt-3 click-sound" onclick="checkoutProcess()">THANH TOÁN NGAY</button>
+        </div>
+    </div>
+
+    <div id="checkout-modal" class="modal-overlay">
+        <div class="modal-box glow-border">
+            <h2 style="color: var(--primary);">Thông Tin Giao Hàng</h2>
+            <p style="color: var(--text-muted); margin-bottom: 20px; font-size: 14px;">THÀNH PHÁT cam kết bảo mật thông tin 100%.</p>
+            <input type="text" id="cus-name" class="custom-input mb-3" placeholder="Tên người nhận">
+            <input type="text" id="cus-phone" class="custom-input mb-3" placeholder="Số điện thoại">
+            <textarea id="cus-address" class="custom-input mb-3" placeholder="Địa chỉ giao hàng" rows="3"></textarea>
+            <div style="display: flex; gap: 10px;">
+                <button class="btn-secondary w-100 click-sound" onclick="closeCheckout()">Hủy</button>
+                <button class="btn-primary w-100 click-sound" onclick="confirmOrder()">Xác Nhận Đặt</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="toast-box"></div>
+
+    <footer class="footer mt-5">
+        <div class="container">
+            <div class="new-footer-grid">
+                <div class="f-hq">
+                    <h3 class="logo" style="margin-bottom: 15px;"><i class="fa-solid fa-bolt" style="color: red;"></i> THÀNH PHÁT TECH</h3>
+                    <p style="font-size: 14px; margin-bottom: 15px; line-height: 1.6;">Điểm đến tin cậy của hàng vạn Gamer và Editor. Cam kết giá tốt nhất thị trường, dịch vụ hậu mãi và sửa chữa số 1.</p>
+                    <div class="hq-card">
+                        <span class="sr-badge">★ TRỤ SỞ CHÍNH</span>
+                        <h4 style="margin: 15px 0 5px; font-size: 16px;">CÔNG TY THÀNH PHÁT</h4>
+                        <p><i class="fa-solid fa-location-dot"></i> 123 Đường Công Nghệ, Quận 1, TP.HCM</p>
+                        <p><i class="fa-solid fa-phone"></i> Hotline / Zalo: 1900 0243</p>
+                        <p><i class="fa-solid fa-clock"></i> Giờ làm việc: 08:30 - 21:00 (Cả T7 & CN)</p>
+                    </div>
+                </div>
+
+                <div class="f-map">
+                    <h4 style="color: white; margin-bottom: 15px; border-bottom: 2px solid var(--danger); display: inline-block; padding-bottom: 5px;">BẢN ĐỒ CHỈ ĐƯỜNG</h4>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.296181958611!2d106.69742471462261!3d10.788599492312675!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752f36dbb8b8eb%3A0xc008ebec936d856!2sNhà%20Thờ%20Đức%20Bà%20Sài%20Gòn!5e0!3m2!1svi!2s!4v1680104618758!5m2!1svi!2s" width="100%" height="220" style="border:0; border-radius: 8px; filter: contrast(1.1) brightness(0.9);" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+
+                <div class="f-newsletter">
+                    <h4 style="color: white; margin-bottom: 15px; border-bottom: 2px solid var(--primary); display: inline-block; padding-bottom: 5px;">ĐĂNG KÝ NHẬN VOUCHER</h4>
+                    <p style="font-size: 13px; color: #aaa; margin-bottom: 15px;">Nhập email để săn mã giảm giá lên đến 500K mỗi dịp cuối tuần!</p>
+                    <div style="display: flex; gap: 5px; margin-bottom: 25px;">
+                        <input type="text" placeholder="Email của bro..." style="flex: 1; padding: 12px; border-radius: 4px; border: none; outline: none; font-weight: bold;">
+                        <button class="click-sound" style="background: var(--danger); color: white; border: none; padding: 0 20px; border-radius: 4px; cursor: pointer; font-weight: 800;">GỬI</button>
+                    </div>
+                    <h4 style="color: white; margin-bottom: 10px; font-size: 14px;">THANH TOÁN AN TOÀN</h4>
+                    <div class="trust-badges" style="display: flex; gap: 10px; flex-wrap: wrap;">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Visa.svg/1200px-Visa.svg.png" style="height: 30px; background: white; padding: 4px; border-radius: 4px;" alt="Visa">
+                        <img src="https://upload.wikimedia.org/wikipedia/vi/f/fe/MoMo_Logo.png" style="height: 30px; background: white; padding: 4px; border-radius: 4px;" alt="Momo">
+                        <img src="https://vinadesign.vn/uploads/images/2023/05/vnpay-logo-vinadesign-25-12-57-55.jpg" style="height: 30px; background: white; padding: 4px; border-radius: 4px;" alt="VNPAY">
+                    </div>
+                </div>
+            </div>
+
+            <div class="copyright text-center mt-5" style="border-top: 1px solid #333; padding-top: 20px; font-size: 13px; color: #888;">
+                <p>© 2026 CÔNG TY TNHH TIN HỌC THÀNH PHÁT. Giấy chứng nhận ĐKKD số 031xxxxxxx do Sở KHĐT TP.HCM cấp.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
